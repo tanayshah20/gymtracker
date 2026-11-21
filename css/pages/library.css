@@ -1,0 +1,11 @@
+/* Library screen */
+/* LIBRARY */
+.lib-sec{padding:var(--sp4) 0 var(--sp1)}
+.lib-it{display:flex;align-items:center;gap:var(--sp2);padding:8px 0 8px var(--sp1);border-bottom:1px solid var(--bdr);cursor:pointer;border-radius:var(--r-sm)}
+.lib-it:hover{background:var(--surf)}
+.lib-n{font-weight:700;font-size:var(--text-sm)}
+.lib-m{font-size:var(--text-2xs);color:var(--muted);margin-top:1px}
+.star{color:var(--faint)}
+.star.on{color:var(--acc)}
+.star .ic{fill:currentColor;stroke:none}
+

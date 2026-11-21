@@ -1,0 +1,9 @@
+/* Routine screen */
+/* ROUTINE */
+.r-row{display:flex;gap:var(--sp3);align-items:center;padding:var(--sp3) 0;border-bottom:1px solid var(--bdr)}
+.r-row:last-child{border-bottom:none}
+.r-move{display:grid;gap:2px}
+.r-n{font-weight:700;font-size:var(--text-sm);margin-bottom:6px}
+.r-f{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:var(--text-2xs);color:var(--muted)}
+.r-f label{display:inline-flex;align-items:center;gap:5px}
+
